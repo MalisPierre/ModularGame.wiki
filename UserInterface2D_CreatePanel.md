@@ -1,4 +1,4 @@
-void [UserInterface2D](https://github.com/MalisPierre/ModularGame/wiki/UserInterface2D).[CreatePanel](https://github.com/MalisPierre/ModularGame/wiki/UserInterface2D_CreatePanel)(string ScriptId, string PanelId)
+[Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D) [UserInterface2D](https://github.com/MalisPierre/ModularGame/wiki/UserInterface2D).[CreatePanel](https://github.com/MalisPierre/ModularGame/wiki/UserInterface2D_CreatePanel)(string ScriptId, string PanelId)
 
 
 _____________________________________________
