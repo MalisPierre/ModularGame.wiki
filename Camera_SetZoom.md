@@ -1,4 +1,4 @@
-[Camera](https://github.com/MalisPierre/ModularGame/wiki/Camera).[SetZoom](https://github.com/MalisPierre/ModularGame/wiki/Camera_SetZoom)([Float] (https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/float) Value)
+[Camera](https://github.com/MalisPierre/ModularGame/wiki/Camera).[SetZoom](https://github.com/MalisPierre/ModularGame/wiki/Camera_SetZoom)(Float Value)
 
 
 _____________________________________________
