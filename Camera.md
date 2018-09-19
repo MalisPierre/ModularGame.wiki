@@ -16,7 +16,7 @@ float GetZoom()
 
 void SetZoom(float NewZoom)
 
-void SetOrthographic()
+void [SetOrthographic](https://github.com/MalisPierre/ModularGame/wiki/Camera_-SetOrthographic)()
 
 void SetPerspective()
 
