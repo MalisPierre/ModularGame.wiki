@@ -5,9 +5,14 @@
 _______________________________________
 ## Description:
 
-[Item2D](https://github.com/MalisPierre/ModularGame/wiki/Item2D) is the base Class for all Ui elements.
-This class allow you to move UI elements on a [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D)
+[Item2D](https://github.com/MalisPierre/ModularGame/wiki/Item2D) is the base Class for all UI elements.
+This class allow you to move,delete,hide,show UI elements on a [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D)
+this class is the base class of:
 
+*  [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D)
+*  [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D)
+*  [Button2D](https://github.com/MalisPierre/ModularGame/wiki/Button2D)
+*  [Slider2D](https://github.com/MalisPierre/ModularGame/wiki/Slider2D)
 
 
 ______________________________________
