@@ -14,7 +14,7 @@ ______________________________________
 
 float GetZoom()
 
-void SetZoom(float NewZoom)
+void [SetZoom](https://github.com/MalisPierre/ModularGame/wiki/Camera_SetZoom)(float NewZoom)
 
 void [SetOrthographic](https://github.com/MalisPierre/ModularGame/wiki/Camera_-SetOrthographic)()
 
