@@ -1,6 +1,4 @@
-# Class [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D)
-
-
+# Class [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D): [Item2D](https://github.com/MalisPierre/ModularGame/wiki/Item2D)
 
 _______________________________________
 ## Description:
@@ -12,6 +10,9 @@ You can manage your UI elements from here.
 
 ______________________________________
 ## Functions:
+
+Inherit from [Item2D](https://github.com/MalisPierre/ModularGame/wiki/Item2D), so look for other functions there.
+
 
 [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D) [CreateText](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_CreateText)(string Id, string Name)
 
