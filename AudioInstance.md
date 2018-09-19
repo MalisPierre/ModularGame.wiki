@@ -9,3 +9,11 @@ You will need to call functions from [AudioHandler](https://github.com/MalisPier
 _______________________________
 ## Functions:
 
+
+void [SetAudioFile](https://github.com/MalisPierre/ModularGame/wiki/AudioInstance_SetAudioFile)(string SourcePath, bool IsLooping)
+
+void [SetVolume](https://github.com/MalisPierre/ModularGame/wiki/AudioInstance_SetVolume)(float NewVolume)
+
+float [GetVolume](https://github.com/MalisPierre/ModularGame/wiki/AudioInstance_GetVolume)(Void)
+
+string [GetId](https://github.com/MalisPierre/ModularGame/wiki/AudioInstance_GetId)(Void)
