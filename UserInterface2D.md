@@ -5,7 +5,7 @@
 _______________________________________
 ## Description:
 
-This Class allow you to manage the User Interface
+This Class allow you to manage the Differents [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D) Within your User Interface
 
 
 
