@@ -13,4 +13,17 @@ This Class allow you to setup the Text on a 2d Panel.
 ______________________________________
 ## Functions:
 
-float [GetZoom](https://github.com/MalisPierre/ModularGame/wiki/Camera_GetZoom)()
+Inherit from [Item2D](https://github.com/MalisPierre/ModularGame/wiki/Item2D), so look for other functions there.
+
+--------------------------------------------
+
+
+void [SetText](https://github.com/MalisPierre/ModularGame/wiki/Text2D_SetText)(string NewText)
+
+string [GetText](https://github.com/MalisPierre/ModularGame/wiki/Text2D_GetText)()
+
+void [SetColor](https://github.com/MalisPierre/ModularGame/wiki/Text2D_SetColor)(Color NewColor)
+
+void [SetFontSize](https://github.com/MalisPierre/ModularGame/wiki/Text2D_SetFontSize)(string NewSize)
+
+void [SetFontType](https://github.com/MalisPierre/ModularGame/wiki/Text2D_SetFontType)(Font NewFont)
