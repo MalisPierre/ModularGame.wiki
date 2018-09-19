@@ -14,7 +14,7 @@ ___________________________________________
 
 ___________________________________________
 ## Returns:
-* [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D) Panel: The Panel2D Object or nill
+* [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D): The Panel2D Object or nill
 
 _____________________________________
 ## Code Example:
