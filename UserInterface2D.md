@@ -14,7 +14,7 @@ ______________________________________
 
 float GetZoom()
 
-void [CreatePanel](https://github.com/MalisPierre/ModularGame/wiki/UserInterface2D_CreatePanel)(string Id, string Name)
+void [CreatePanel](https://github.com/MalisPierre/ModularGame/wiki/UserInterface2D_CreatePanel)(string ScriptId, string PanelId)
 
 void [DeletePanel](https://github.com/MalisPierre/ModularGame/wiki/UserInterface2D_DeletePanel)(string Id)
 
