@@ -1,13 +1,13 @@
-void [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D).[SetFontSize](https://github.com/MalisPierre/ModularGame/wiki/Text2D_SetFontSize)(Font NewFont)
+void [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D).[SetFontSize](https://github.com/MalisPierre/ModularGame/wiki/Text2D_SetFontSize)(int Size)
 
 _____________________________________________
 ## Description:
 
-SetColor change the color of the [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D).
+SetFontSize change the size of the [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D).
 ___________________________________________
 ## Parameters:
 
-* Color NewColor: The New Color to display (R,G,B,A)
+* int Size: The new size of the font (recommended 6-94)
 ___________________________________________
 ## Returns:
 
@@ -17,9 +17,8 @@ ___________________________________________
 ## Code Example:
 
 ```
-function ChangeTextFont()
-        NewFont = Framework.GetAssetManager().GetFont("ContentName:BundleName:Fonts/FontName")
+function ChangeTextSize()
 	MyText= Framework.UserInterface_2D.FindPanel("LoadMenu").FindText("MyText")
-	MyText.SetFont(NewFont)
+	MyText.SetFontSize(16)
 end
 ```
