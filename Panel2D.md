@@ -43,3 +43,20 @@ void [DeleteButtonById]()(string Id)
 
 void [DeleteButtonByIndex]()(int Idx)
 
+--------------------------------
+
+Slider2D [CreateSlider]()(string Id, string Name)
+
+Slider2D [FindSlider]()(string Id)
+
+Slider2D [GetSlider]()(int Idx)
+
+int [GetSliderCount]()()
+
+void [DeleteAllSliders]()()
+
+void [DeleteSliderById]()(string Id)
+
+void [DeleteSliderByIndex]()(int Idx)
+
+___________________________________________
