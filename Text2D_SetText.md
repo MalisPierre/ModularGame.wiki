@@ -17,4 +17,8 @@ ___________________________________________
 ## Code Example:
 
 ```
+function ChangeText()
+	MyText= Framework.UserInterface_2D.FindPanel("LoadMenu").FindText("MyText")
+	MyText.SetText("My New Text To Display")
+end
 ```
