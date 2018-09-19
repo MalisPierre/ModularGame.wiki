@@ -1,4 +1,4 @@
-string [Item2D](https://github.com/MalisPierre/ModularGame/wiki/Item2D).[Delete](https://github.com/MalisPierre/ModularGame/wiki/Item2D_Delete)()
+void [Item2D](https://github.com/MalisPierre/ModularGame/wiki/Item2D).[Delete](https://github.com/MalisPierre/ModularGame/wiki/Item2D_Delete)()
 
 _____________________________________________
 ## Description:
