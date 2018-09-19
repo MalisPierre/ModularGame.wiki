@@ -32,18 +32,18 @@ void [Delete](https://github.com/MalisPierre/ModularGame/wiki/Item2D_Delete)()
 
 void [SetPivot](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetPivot)(Vector3 PivotPos)
 
-void [SetOffsetSize](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetOffsetSize)(Vector3 NewSize)
+<!---void [SetOffsetSize](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetOffsetSize)(Vector3 NewSize)--->
 
 void [SetOffsetPos](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetOffsetPos)(Vector3 Anchor)
 
-Vector3 [GetOffsetPos](https://github.com/MalisPierre/ModularGame/wiki/Item2D_GetOffsetPos)()
+<!---Vector3 [GetOffsetPos](https://github.com/MalisPierre/ModularGame/wiki/Item2D_GetOffsetPos)()--->
 
-void [SetOffsetMin](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetOffsetMin)(Vector3 NewSize)
+<!---void [SetOffsetMin](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetOffsetMin)(Vector3 NewSize)--->
 
-void [SetOffsetMax](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetOffsetMax)(Vector3 NewSize)
+<!---void [SetOffsetMax](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetOffsetMax)(Vector3 NewSize)--->
 
-void [SetAnchorMin](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetAnchorMin)(Vector3 AnchorMin)
+<!---void [SetAnchorMin](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetAnchorMin)(Vector3 AnchorMin)--->
  
-void [SetAnchorMax](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetAnchorMax)(Vector3 AnchorMax)
+<!---void [SetAnchorMax](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetAnchorMax)(Vector3 AnchorMax)--->
 
-void [SetPosition](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetPosition)(Vector3 NewMin, Vector3 NewMax)
+<!---void [SetPosition](https://github.com/MalisPierre/ModularGame/wiki/Item2D_SetPosition)(Vector3 NewMin, Vector3 NewMax)--->
