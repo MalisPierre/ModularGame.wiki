@@ -13,6 +13,7 @@ ______________________________________
 
 Inherit from [Item2D](https://github.com/MalisPierre/ModularGame/wiki/Item2D), so look for other functions there.
 
+--------------------------------------------
 
 [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D) [CreateText](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_CreateText)(string Id, string Name)
 
