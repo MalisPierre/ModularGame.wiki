@@ -12,7 +12,7 @@ This Class allow you to customize the Camera in the scene.
 ______________________________________
 ## Functions:
 
-float GetZoom()
+float [GetZoom](https://github.com/MalisPierre/ModularGame/wiki/Camera_GetZoom)()
 
 void [SetZoom](https://github.com/MalisPierre/ModularGame/wiki/Camera_SetZoom)(float NewZoom)
 
