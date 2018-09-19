@@ -13,4 +13,18 @@ You can manage your UI elements from here.
 ______________________________________
 ## Functions:
 
-void [CreatePanel](https://github.com/MalisPierre/ModularGame/wiki/UserInterface2D_CreatePanel)(string AssetId, string PanelId)
+Text2D [CreateText](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_CreateText)(string Id, string Name)
+
+Text2D [FindText](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_FindText)(string Id)
+
+Text2D [GetText](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_GetText)(int Idx)
+
+int [GetTextCount](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_GetTextCount)()
+ 
+void [DeleteAllTexts](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_DeleteAllTexts)()
+  
+void [DeleteTextById](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_DeleteTextById)(string Id)
+
+void [DeleteTextByIndex](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_DeleteTextByIndex)(int Idx)
+
+
