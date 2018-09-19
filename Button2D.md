@@ -13,12 +13,17 @@ _____________________________________
 ## Variables:
 
 Color 	_DefaultColor: The Normal Color of the button
+
 Color 	_HoverColor: The Color of the button when the mouse is Hover it
+
 Color 	_ClickedColor: The color of the button when it is clicked
 
 Sprite 	_DefaultSprite: The Normal Sprite of the button
+
 Sprite 	_HoverSprite: The Sprite of the button when the mouse is Hover it
+
 Sprite 	_ClickedSprite: The Sprite of the button when it is clicked
+
 ______________________________________
 ## Functions:
 
