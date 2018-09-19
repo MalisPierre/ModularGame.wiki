@@ -4,7 +4,7 @@ void [UserInterface2D](https://github.com/MalisPierre/ModularGame/wiki/UserInter
 _____________________________________________
 ## Description:
 
-DeletePanel Destroy the specified Panel2D from the Game.
+DeletePanel Destroy the specified [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D) from the Game.
 
 
 ___________________________________________
