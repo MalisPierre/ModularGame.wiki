@@ -10,6 +10,13 @@ In Orthographic mode, the Zoom translate into the Camera Size.
 
 
 ___________________________________________
+## Parameters:
+[Float](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/float) Value : The Value of the Zoom.
+
+
+___________________________________________
+## Code Example:
+
 ```
 function Update()
 	if  Framework.Input.CheckInput(Framework.CreateKeyCode("P")) then
