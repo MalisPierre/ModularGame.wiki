@@ -5,7 +5,7 @@ _____________________________________________
 ## Description:
 
 SetOrthographic Allow you to set the Camera to Orthographic Mode.
-Usefull for 2 Games.
+Usefull for 2d Games.
 
 
 ___________________________________________
