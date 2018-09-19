@@ -22,5 +22,5 @@ _____________________________________
 
 _____________________________________
 ## Secondary Class List:
-
-*  [AudioInstance](https://github.com/MalisPierre/ModularGame/wiki/AudioInstance)
+*  [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D)
+<!---*  [AudioInstance](https://github.com/MalisPierre/ModularGame/wiki/AudioInstance)--->
