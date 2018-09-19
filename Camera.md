@@ -16,38 +16,38 @@ float GetZoom()
 
 void [SetZoom](https://github.com/MalisPierre/ModularGame/wiki/Camera_SetZoom)(float NewZoom)
 
-void [SetOrthographic](https://github.com/MalisPierre/ModularGame/wiki/Camera_-SetOrthographic)()
+void [SetOrthographic](https://github.com/MalisPierre/ModularGame/wiki/Camera_SetOrthographic)()
 
-void SetPerspective()
+void [SetPerspective](https://github.com/MalisPierre/ModularGame/wiki/Camera_SetPerspective)()
 
-void LookAt(Vector3 TargetPos)
+void [LookAt](https://github.com/MalisPierre/ModularGame/wiki/Camera_LookAt)(Vector3 TargetPos)
 
-void MoveToward(Vector3 TargetPos, float Step)
+void [MoveToward](https://github.com/MalisPierre/ModularGame/wiki/Camera_MoveToward)(Vector3 TargetPos, float Step)
 
-void SetPosition(Vector3 NewPos)
+void [SetPosition](https://github.com/MalisPierre/ModularGame/wiki/Camera_SetPosition)(Vector3 NewPos)
 
-void MoveUp(float Step)
+void [MoveUp](https://github.com/MalisPierre/ModularGame/wiki/Camera_MoveUp)(float Step)
 
-void MoveRight(float Step)
+void [MoveRight](https://github.com/MalisPierre/ModularGame/wiki/Camera_MoveRight)(float Step)
 
-void MoveForward(float Step)
+void [MoveForward](https://github.com/MalisPierre/ModularGame/wiki/Camera_MoveForward)(float Step)
 
-void RotateUp(float Step)
+void [RotateUp](https://github.com/MalisPierre/ModularGame/wiki/Camera_RotateUp)(float Step)
 
-void RoateDown(float Step)
+void [RoateDown](https://github.com/MalisPierre/ModularGame/wiki/Camera_RotateDown)(float Step)
 
-void RotateRight(float Step)
+void [RotateRight](https://github.com/MalisPierre/ModularGame/wiki/Camera_RotateRight)(float Step)
 
-void RotateLeft(float Step)
+void [RotateLeft](https://github.com/MalisPierre/ModularGame/wiki/Camera_RotateLeft)(float Step)
 
-float GetRotationX()
+float [GetRotationX](https://github.com/MalisPierre/ModularGame/wiki/Camera_GetRotationX)()
 
-float GetRotationY()
+float [GetRotationY](https://github.com/MalisPierre/ModularGame/wiki/Camera_GetRotationY)()
 
-float GetRotationZ()
+float [GetRotationZ](https://github.com/MalisPierre/ModularGame/wiki/Camera_GetRotationZ)()
 
-Vector3 GetRotation()
+Vector3 [GetRotation](https://github.com/MalisPierre/ModularGame/wiki/Camera_GetRotation)()
 
-void SetRotation(Vector3 Rot)
+void [SetRotation](https://github.com/MalisPierre/ModularGame/wiki/Camera_SetRotation)(Vector3 Rot)
 
 
