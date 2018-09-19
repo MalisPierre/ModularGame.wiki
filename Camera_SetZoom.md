@@ -11,19 +11,11 @@ In Orthographic mode, the Zoom translate into the Camera Size.
 
 ___________________________________________
 ```
-
 function Update()
-
-	if  Framework.Input.CheckInput(Framework.Engine.Call("GetKey", {"CameraUp"})) then
-		Framework.Camera.RotateUp(1.0)
-	elseif  Framework.Input.CheckInput(Framework.Engine.Call("GetKey", {"CameraDown"})) then
-		Framework.Camera.RotateDown(1.0)
-	end
-
-	if  Framework.Input.CheckInput(Framework.Engine.Call("GetKey", {"CameraRight"})) then
-		Framework.Camera.RotateRight(1.0)
-	elseif  Framework.Input.CheckInput(Framework.Engine.Call("GetKey", {"CameraLeft"})) then
-		Framework.Camera.RotateLeft(1.0)
-	end
+	if  Framework.Input.CheckInput(Framework.CreateKeyCode("P")) then
+		Framework.Camera.SetZoom(5.0)
+        elseif  Framework.Input.CheckInput(Framework.CreateKeyCode("M")) then
+                Framework.Camera.SetZoom(15.0)
+        end
 end
 ```
