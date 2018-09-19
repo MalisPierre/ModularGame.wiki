@@ -9,10 +9,14 @@ CreatePanelAllow you to Create a new Panel Prefab and Display it into the HUD.
 
 ___________________________________________
 ## Parameters:
-* String ScriptId: The Path of the Script To load
+* String AssetId: The Path of the Prefab To load into the GUI
 * String PanelId: The New Id of the Panel
 
 ___________________________________________
+## Returns:
+* [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D) Panel: The Panel2D Object or nill
+
+_____________________________________
 ## Code Example:
 
 ```
