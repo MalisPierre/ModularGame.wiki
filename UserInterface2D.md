@@ -12,8 +12,6 @@ This Class allow you to manage the User Interface
 ______________________________________
 ## Functions:
 
-float GetZoom()
-
 void [CreatePanel](https://github.com/MalisPierre/ModularGame/wiki/UserInterface2D_CreatePanel)(string AssetId, string PanelId)
 
 void [DeletePanel](https://github.com/MalisPierre/ModularGame/wiki/UserInterface2D_DeletePanel)(string Id)
