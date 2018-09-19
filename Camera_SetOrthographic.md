@@ -1,4 +1,4 @@
-[Camera](https://github.com/MalisPierre/ModularGame/wiki/Camera).[SetOrthographic](https://github.com/MalisPierre/ModularGame/wiki/Camera_SetOrthographic)(Void)
+void [Camera](https://github.com/MalisPierre/ModularGame/wiki/Camera).[SetOrthographic](https://github.com/MalisPierre/ModularGame/wiki/Camera_SetOrthographic)(Void)
 
 
 _____________________________________________
