@@ -27,4 +27,17 @@ void [DeleteTextById](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_De
 
 void [DeleteTextByIndex](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_DeleteTextByIndex)(int Idx)
 
+Button2D [CreateButton]()(string Id, string Name)
+ 
+Button2D [FindButton]()(string Id)
+
+Button2D [GetButton]()(int Idx)
+
+int [GetButtonCount]()()
+
+void [DeleteAllButtons]()()
+
+void [DeleteButtonById]()(string Id)
+
+void [DeleteButtonByIndex]()(int Idx)
 
