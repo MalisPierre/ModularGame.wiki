@@ -17,3 +17,7 @@ ______________________________________
 [AudioInstance](https://github.com/MalisPierre/ModularGame/wiki/AudioInstance) [FindAudio](https://github.com/MalisPierre/ModularGame/wiki/AudioHandler_FindAudio)([String](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/string) AudioId)
 
 [AudioInstance](https://github.com/MalisPierre/ModularGame/wiki/AudioInstance) [GetAudio](https://github.com/MalisPierre/ModularGame/wiki/AudioHandler_GetAudio)([int](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/int) AudioIdx)
+
+[int](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/int) [GetAudioCount](https://github.com/MalisPierre/ModularGame/wiki/AudioHandler_GetAudioCount)()
+
+Void [RemoveAudio](https://github.com/MalisPierre/ModularGame/wiki/AudioHandler_RemoveAudio)([String](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/string) AudioId)
