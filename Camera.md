@@ -5,7 +5,17 @@ _______________________________________
 
 This Class allow you to customize the Camera in the scene.
 
-
+______________________________________
 ## Functions:
 
-trtrgr
+float GetZoom()
+
+void SetZoom(float NewZoom)
+
+void SetOrthographic()
+
+void SetPerspective()
+
+void LookAt(Vector3 TargetPos)
+
+void MoveToward(Vector3 TargetPos, float Step)
