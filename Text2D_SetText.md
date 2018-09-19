@@ -17,9 +17,4 @@ ___________________________________________
 ## Code Example:
 
 ```
-function DestroyText()
-     MyPanel = Framework.UserInterface_2D.FindPanel("MyPanelId")
-     MyText = MyPanel.FindText("MyTextId")
-     MyText.Delete()
-end
 ```
