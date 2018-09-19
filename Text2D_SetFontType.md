@@ -1,13 +1,13 @@
-void [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D).[SetFontSize](https://github.com/MalisPierre/ModularGame/wiki/Text2D_SetFontSize)(Font NewFont)
+void [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D).[SetFontType](https://github.com/MalisPierre/ModularGame/wiki/Text2D_SetFontType)(Font NewFont)
 
 _____________________________________________
 ## Description:
 
-SetColor change the color of the [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D).
+SetFontType change the Font of the [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D).
 ___________________________________________
 ## Parameters:
 
-* Color NewColor: The New Color to display (R,G,B,A)
+* Font NewFont: The New Font to display the text in.
 ___________________________________________
 ## Returns:
 
