@@ -13,11 +13,11 @@ You can manage your UI elements from here.
 ______________________________________
 ## Functions:
 
-Text2D [CreateText](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_CreateText)(string Id, string Name)
+[Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D) [CreateText](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_CreateText)(string Id, string Name)
 
-Text2D [FindText](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_FindText)(string Id)
+[Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D) [FindText](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_FindText)(string Id)
 
-Text2D [GetText](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_GetText)(int Idx)
+[Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D) [GetText](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_GetText)(int Idx)
 
 int [GetTextCount](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_GetTextCount)()
  
@@ -29,34 +29,34 @@ void [DeleteTextByIndex](https://github.com/MalisPierre/ModularGame/wiki/Panel2D
 
 --------------------------------
 
-Button2D [CreateButton]()(string Id, string Name)
+[Button2D](https://github.com/MalisPierre/ModularGame/wiki/Button2D) [CreateButton](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_CreateButton)(string Id, string Name)
  
-Button2D [FindButton]()(string Id)
+[Button2D](https://github.com/MalisPierre/ModularGame/wiki/Button2D) [FindButton](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_FindButton)(string Id)
 
-Button2D [GetButton]()(int Idx)
+[Button2D](https://github.com/MalisPierre/ModularGame/wiki/Button2D) [GetButton](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_GetButton)(int Idx)
 
-int [GetButtonCount]()()
+int [GetButtonCount](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_GetButtonCount)()
 
-void [DeleteAllButtons]()()
+void [DeleteAllButtons](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_DeleteAllButtons)()
 
-void [DeleteButtonById]()(string Id)
+void [DeleteButtonById](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_DeleteButtonById)(string Id)
 
-void [DeleteButtonByIndex]()(int Idx)
+void [DeleteButtonByIndex](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_DeleteButtonByIndex)(int Idx)
 
 --------------------------------
 
-Slider2D [CreateSlider]()(string Id, string Name)
+[Slider2D](https://github.com/MalisPierre/ModularGame/wiki/Slider2D) [CreateSlider](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_CreateSlider)(string Id, string Name)
 
-Slider2D [FindSlider]()(string Id)
+[Slider2D](https://github.com/MalisPierre/ModularGame/wiki/Slider2D) [FindSlider](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_FindSlider)(string Id)
 
-Slider2D [GetSlider]()(int Idx)
+[Slider2D](https://github.com/MalisPierre/ModularGame/wiki/Slider2D) [GetSlider](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_GetSlider)(int Idx)
 
-int [GetSliderCount]()()
+int [GetSliderCount](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_GetSliderCount)()
 
-void [DeleteAllSliders]()()
+void [DeleteAllSliders](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_DeleteAllSliders)()
 
-void [DeleteSliderById]()(string Id)
+void [DeleteSliderById](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_DeleteSliderById)(string Id)
 
-void [DeleteSliderByIndex]()(int Idx)
+void [DeleteSliderByIndex](https://github.com/MalisPierre/ModularGame/wiki/Panel2D_DeleteSliderByIndex)(int Idx)
 
 ___________________________________________
