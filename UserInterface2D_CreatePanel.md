@@ -4,7 +4,7 @@ Void [UserInterface2D](https://github.com/MalisPierre/ModularGame/wiki/UserInter
 _____________________________________________
 ## Description:
 
-CreatePanelAllow you to Create a new Panel Prefab and Display it into the HUD.
+CreatePanelAllow you to Create a new [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D) Prefab and Display it into the HUD.
 
 
 ___________________________________________
