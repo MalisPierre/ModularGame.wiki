@@ -3,12 +3,13 @@ void [Button2D](https://github.com/MalisPierre/ModularGame/wiki/Button2D).[Activ
 _____________________________________________
 ## Description:
 
-Activate change the size of the [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D).
+Activate the [Button2D](https://github.com/MalisPierre/ModularGame/wiki/Button2D).
 ___________________________________________
 ## Parameters:
 
-* int Size: The new size of the font (recommended 6-94)
-___________________________________________
+* Void
+
+__________________________________________
 ## Returns:
 
 * Void
@@ -17,8 +18,4 @@ ___________________________________________
 ## Code Example:
 
 ```
-function ChangeTextSize()
-	MyText= Framework.UserInterface_2D.FindPanel("LoadMenu").FindText("MyText")
-	MyText.SetFontSize(16)
-end
 ```
