@@ -22,6 +22,7 @@ _____________________________________
 
 _____________________________________
 ## Secondary Class List:
+*  [KeyCode](https://docs.unity3d.com/ScriptReference/KeyCode.html)
 *  [Item2D](https://github.com/MalisPierre/ModularGame/wiki/Item2D)
 *  [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D)
 *  [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D)
