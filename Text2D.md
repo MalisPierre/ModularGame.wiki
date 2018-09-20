@@ -6,7 +6,7 @@
 _______________________________________
 ## Description:
 
-This Class allow you to setup the Text on a 2d Panel.
+This Class allow you to setup a Text on a 2d Panel.
 [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D) inherit from [Item2D](https://github.com/MalisPierre/ModularGame/wiki/Item2D)
 
 
