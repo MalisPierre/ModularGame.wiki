@@ -25,7 +25,5 @@ function Init()
 	SliderObj.SetMinValue(0)
 	SliderObj.SetMaxValue(10)
 	SliderObj.SetValue(2)
-        SliderValue = SliderObj.GetValue()
-        --SliderValue == 2
 end
 ```
