@@ -1,4 +1,4 @@
-bool [Input](https://github.com/MalisPierre/ModularGame/wiki/Input).[CheckInputDown](https://github.com/MalisPierre/ModularGame/wiki/Button2D_CheckInputDown)([Keycode](https://docs.unity3d.com/ScriptReference/KeyCode.html) Code)
+bool [Input](https://github.com/MalisPierre/ModularGame/wiki/Input).[CheckInputDown](https://github.com/MalisPierre/ModularGame/wiki/Input_CheckInputDown)([Keycode](https://docs.unity3d.com/ScriptReference/KeyCode.html) Code)
 
 _____________________________________________
 ## Description:
