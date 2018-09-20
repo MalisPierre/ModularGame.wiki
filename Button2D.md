@@ -6,7 +6,7 @@
 _______________________________________
 ## Description:
 
-This Class allow you to setup the Button on a 2d Panel.
+This Class allow you to setup a Button on a 2d Panel.
 [Button2D](https://github.com/MalisPierre/ModularGame/wiki/Button2D) inherit from [Item2D](https://github.com/MalisPierre/ModularGame/wiki/Item2D)
 
 _____________________________________
