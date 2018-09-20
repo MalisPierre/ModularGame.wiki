@@ -1,4 +1,4 @@
-void[Slider2D](https://github.com/MalisPierre/ModularGame/wiki/Slider2D).[SetMaxValue](https://github.com/MalisPierre/ModularGame/wiki/Slider2D_SetMaxValue)(float NewValue)
+void [Slider2D](https://github.com/MalisPierre/ModularGame/wiki/Slider2D).[SetMaxValue](https://github.com/MalisPierre/ModularGame/wiki/Slider2D_SetMaxValue)(float NewValue)
 
 _____________________________________________
 ## Description:
