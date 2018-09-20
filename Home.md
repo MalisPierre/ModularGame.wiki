@@ -22,5 +22,9 @@ _____________________________________
 
 _____________________________________
 ## Secondary Class List:
+*  [Item2D](https://github.com/MalisPierre/ModularGame/wiki/Item2D)
 *  [Panel2D](https://github.com/MalisPierre/ModularGame/wiki/Panel2D)
+*  [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D)
+*  [Button2D](https://github.com/MalisPierre/ModularGame/wiki/Button2D)
+*  [Slider2D](https://github.com/MalisPierre/ModularGame/wiki/Slider2D)
 <!---*  [AudioInstance](https://github.com/MalisPierre/ModularGame/wiki/AudioInstance)--->
