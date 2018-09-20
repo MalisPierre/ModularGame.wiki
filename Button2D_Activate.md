@@ -3,7 +3,7 @@ void [Button2D](https://github.com/MalisPierre/ModularGame/wiki/Button2D).[Activ
 _____________________________________________
 ## Description:
 
-Activate the [Button2D](https://github.com/MalisPierre/ModularGame/wiki/Button2D).
+Activate the [Button2D](https://github.com/MalisPierre/ModularGame/wiki/Button2D), allowing you to click on it.
 ___________________________________________
 ## Parameters:
 
