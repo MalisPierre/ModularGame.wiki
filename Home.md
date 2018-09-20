@@ -18,7 +18,7 @@ _____________________________________
 <!---*  [ScriptLibrary](https://github.com/MalisPierre/ModularGame/wiki/ScriptLibrary)--->
 *  [UserInterface2D](https://github.com/MalisPierre/ModularGame/wiki/UserInterface2D)
 <!---*  [UtilsInstance](https://github.com/MalisPierre/ModularGame/wiki/UtilsInstance)--->
-
+*  [AssetManager](https://github.com/MalisPierre/ModularGame/wiki/AssetManager)
 
 _____________________________________
 ## Secondary Class List:
@@ -28,4 +28,5 @@ _____________________________________
 *  [Text2D](https://github.com/MalisPierre/ModularGame/wiki/Text2D)
 *  [Button2D](https://github.com/MalisPierre/ModularGame/wiki/Button2D)
 *  [Slider2D](https://github.com/MalisPierre/ModularGame/wiki/Slider2D)
+*  [Element](https://github.com/MalisPierre/ModularGame/wiki/Element)
 <!---*  [AudioInstance](https://github.com/MalisPierre/ModularGame/wiki/AudioInstance)--->
