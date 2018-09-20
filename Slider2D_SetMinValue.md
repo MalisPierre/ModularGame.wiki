@@ -1,4 +1,4 @@
-void[Slider2D](https://github.com/MalisPierre/ModularGame/wiki/Slider2D).[SetMinValue](https://github.com/MalisPierre/ModularGame/wiki/Slider2D_SetMinValue)(float NewValue)
+void [Slider2D](https://github.com/MalisPierre/ModularGame/wiki/Slider2D).[SetMinValue](https://github.com/MalisPierre/ModularGame/wiki/Slider2D_SetMinValue)(float NewValue)
 
 _____________________________________________
 ## Description:
