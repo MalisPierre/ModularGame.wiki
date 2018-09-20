@@ -13,4 +13,4 @@ ___________________________________________
 __________________________________________
 ## Returns:
 
-* bool: true if the left mousee is being pressed, false if not.
+* bool: true if the left mouse is being pressed, false if not.
