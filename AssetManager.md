@@ -12,8 +12,6 @@ This Class allow you to access a reference to an Asset and instantiate it into t
 ______________________________________
 ## Functions:
 
-Element [FindElementByName](https://github.com/MalisPierre/ModularGame/wiki/AssetManager_FindElementByName)(string Name)
-
 Texture2D [GetTexure](https://github.com/MalisPierre/ModularGame/wiki/AssetManager_GetTexure)(string AssetPath)
 
 Sprite [GetSprite](https://github.com/MalisPierre/ModularGame/wiki/AssetManager_GetSprite)(string AssetPath)
@@ -25,6 +23,8 @@ Element [GetElement](https://github.com/MalisPierre/ModularGame/wiki/AssetManage
 Element [InstantiateElement](https://github.com/MalisPierre/ModularGame/wiki/AssetManager_InstantiateElement)(Element Elem, Vector3 NewPos)
 
 Element [LoadElement](https://github.com/MalisPierre/ModularGame/wiki/AssetManager_LoadElement)(string Name, Vector3 NewPos)
+
+Element [FindElementByName](https://github.com/MalisPierre/ModularGame/wiki/AssetManager_FindElementByName)(string Name)
 
 
    
