@@ -24,7 +24,7 @@ void [SetMaxValue](https://github.com/MalisPierre/ModularGame/wiki/Slider2D_SetM
 
 void [SetValue](https://github.com/MalisPierre/ModularGame/wiki/Slider2D_SetValue)(float NewValue)
 
-float [GetValue](https://github.com/MalisPierre/ModularGame/wiki/Slider2D_)()
+float [GetValue](https://github.com/MalisPierre/ModularGame/wiki/Slider2D_GetValue)()
 _____________________________________
 ## Events:
 
