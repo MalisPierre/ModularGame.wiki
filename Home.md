@@ -9,7 +9,7 @@ breaking the game development in simple categorys.
 It also allow the game to support mods - but a mod Load Order must be put in place.
 It also reduce the amount of recoding you must do in each project.
 
-
+The Documentation is in development alongside the development of the APIs.
 _____________________________________
 ## Primary Class List:
 
